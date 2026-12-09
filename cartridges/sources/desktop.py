@@ -34,6 +34,7 @@ _FILE_BLACKLIST = (
 )
 _EXECUTABLE_BLACKLIST = (
     "steam://rungameid/",
+    "steam steam://rungameid/",
     "heroic://launch/",
     "bottles-cli ",
 )
