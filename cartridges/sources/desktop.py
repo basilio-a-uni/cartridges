@@ -35,6 +35,7 @@ _FILE_BLACKLIST = (
 _EXECUTABLE_BLACKLIST = (
     "steam://rungameid/",
     "steam steam://rungameid/",
+    "xdg-open heroic://launch"
     "heroic://launch/",
     "bottles-cli ",
 )
